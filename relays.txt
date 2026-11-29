@@ -22,10 +22,6 @@ socks5://au-syd-wg-socks5-101.relays.mullvad.net:1080
 socks5://au-syd-wg-socks5-102.relays.mullvad.net:1080
 socks5://au-syd-wg-socks5-103.relays.mullvad.net:1080
 socks5://au-syd-wg-socks5-104.relays.mullvad.net:1080
-socks5://au-syd-wg-socks5-301.relays.mullvad.net:1080
-socks5://au-syd-wg-socks5-302.relays.mullvad.net:1080
-socks5://au-syd-wg-socks5-303.relays.mullvad.net:1080
-socks5://au-syd-wg-socks5-304.relays.mullvad.net:1080
 socks5://at-vie-wg-socks5-001.relays.mullvad.net:1080
 socks5://at-vie-wg-socks5-002.relays.mullvad.net:1080
 socks5://at-vie-wg-socks5-003.relays.mullvad.net:1080
@@ -38,8 +34,6 @@ socks5://br-for-wg-socks5-001.relays.mullvad.net:1080
 socks5://br-for-wg-socks5-002.relays.mullvad.net:1080
 socks5://br-sao-wg-socks5-201.relays.mullvad.net:1080
 socks5://br-sao-wg-socks5-202.relays.mullvad.net:1080
-socks5://br-sao-wg-socks5-301.relays.mullvad.net:1080
-socks5://br-sao-wg-socks5-302.relays.mullvad.net:1080
 socks5://bg-sof-wg-socks5-001.relays.mullvad.net:1080
 socks5://bg-sof-wg-socks5-002.relays.mullvad.net:1080
 socks5://bg-sof-wg-socks5-003.relays.mullvad.net:1080
@@ -78,16 +72,12 @@ socks5://co-bog-wg-socks5-001.relays.mullvad.net:1080
 socks5://co-bog-wg-socks5-002.relays.mullvad.net:1080
 socks5://hr-zag-wg-socks5-001.relays.mullvad.net:1080
 socks5://hr-zag-wg-socks5-002.relays.mullvad.net:1080
-socks5://cy-nic-wg-socks5-001.relays.mullvad.net:1080
-socks5://cy-nic-wg-socks5-002.relays.mullvad.net:1080
 socks5://cz-prg-wg-socks5-101.relays.mullvad.net:1080
 socks5://cz-prg-wg-socks5-103.relays.mullvad.net:1080
 socks5://cz-prg-wg-socks5-201.relays.mullvad.net:1080
 socks5://cz-prg-wg-socks5-202.relays.mullvad.net:1080
 socks5://dk-cph-wg-socks5-401.relays.mullvad.net:1080
 socks5://dk-cph-wg-socks5-402.relays.mullvad.net:1080
-socks5://fr-bod-wg-socks5-001.relays.mullvad.net:1080
-socks5://fr-bod-wg-socks5-002.relays.mullvad.net:1080
 socks5://fr-mrs-wg-socks5-001.relays.mullvad.net:1080
 socks5://fr-mrs-wg-socks5-002.relays.mullvad.net:1080
 socks5://fr-par-wg-socks5-101.relays.mullvad.net:1080
@@ -144,7 +134,6 @@ socks5://mx-qro-wg-socks5-004.relays.mullvad.net:1080
 socks5://nl-ams-wg-socks5-201.relays.mullvad.net:1080
 socks5://nl-ams-wg-socks5-202.relays.mullvad.net:1080
 socks5://nl-ams-wg-socks5-203.relays.mullvad.net:1080
-socks5://nl-ams-wg-socks5-402.relays.mullvad.net:1080
 socks5://nz-akl-wg-socks5-301.relays.mullvad.net:1080
 socks5://nz-akl-wg-socks5-302.relays.mullvad.net:1080
 socks5://nz-akl-wg-socks5-303.relays.mullvad.net:1080
@@ -161,7 +150,6 @@ socks5://pl-waw-wg-socks5-201.relays.mullvad.net:1080
 socks5://pl-waw-wg-socks5-202.relays.mullvad.net:1080
 socks5://pt-lis-wg-socks5-201.relays.mullvad.net:1080
 socks5://pt-lis-wg-socks5-202.relays.mullvad.net:1080
-socks5://pt-lis-wg-socks5-301.relays.mullvad.net:1080
 socks5://ro-buh-wg-socks5-011.relays.mullvad.net:1080
 socks5://ro-buh-wg-socks5-012.relays.mullvad.net:1080
 socks5://ro-buh-wg-socks5-013.relays.mullvad.net:1080
@@ -175,12 +163,8 @@ socks5://sg-sin-wg-socks5-102.relays.mullvad.net:1080
 socks5://sg-sin-wg-socks5-103.relays.mullvad.net:1080
 socks5://sk-bts-wg-socks5-001.relays.mullvad.net:1080
 socks5://sk-bts-wg-socks5-002.relays.mullvad.net:1080
-socks5://si-lju-wg-socks5-001.relays.mullvad.net:1080
-socks5://si-lju-wg-socks5-002.relays.mullvad.net:1080
 socks5://za-jnb-wg-socks5-001.relays.mullvad.net:1080
 socks5://za-jnb-wg-socks5-002.relays.mullvad.net:1080
-socks5://es-bcn-wg-socks5-001.relays.mullvad.net:1080
-socks5://es-bcn-wg-socks5-002.relays.mullvad.net:1080
 socks5://es-bcn-wg-socks5-101.relays.mullvad.net:1080
 socks5://es-bcn-wg-socks5-102.relays.mullvad.net:1080
 socks5://es-bcn-wg-socks5-103.relays.mullvad.net:1080
@@ -189,8 +173,6 @@ socks5://es-mad-wg-socks5-102.relays.mullvad.net:1080
 socks5://es-mad-wg-socks5-203.relays.mullvad.net:1080
 socks5://es-mad-wg-socks5-204.relays.mullvad.net:1080
 socks5://es-mad-wg-socks5-205.relays.mullvad.net:1080
-socks5://es-vlc-wg-socks5-001.relays.mullvad.net:1080
-socks5://es-vlc-wg-socks5-002.relays.mullvad.net:1080
 socks5://ch-zrh-wg-socks5-201.relays.mullvad.net:1080
 socks5://ch-zrh-wg-socks5-202.relays.mullvad.net:1080
 socks5://ch-zrh-wg-socks5-401.relays.mullvad.net:1080
@@ -205,8 +187,6 @@ socks5://th-bkk-wg-socks5-001.relays.mullvad.net:1080
 socks5://th-bkk-wg-socks5-002.relays.mullvad.net:1080
 socks5://tr-ist-wg-socks5-001.relays.mullvad.net:1080
 socks5://tr-ist-wg-socks5-002.relays.mullvad.net:1080
-socks5://gb-glw-wg-socks5-001.relays.mullvad.net:1080
-socks5://gb-glw-wg-socks5-002.relays.mullvad.net:1080
 socks5://gb-lon-wg-socks5-305.relays.mullvad.net:1080
 socks5://gb-lon-wg-socks5-306.relays.mullvad.net:1080
 socks5://gb-lon-wg-socks5-308.relays.mullvad.net:1080
@@ -218,9 +198,6 @@ socks5://ua-iev-wg-socks5-002.relays.mullvad.net:1080
 socks5://us-qas-wg-socks5-101.relays.mullvad.net:1080
 socks5://us-qas-wg-socks5-102.relays.mullvad.net:1080
 socks5://us-qas-wg-socks5-103.relays.mullvad.net:1080
-socks5://us-qas-wg-socks5-201.relays.mullvad.net:1080
-socks5://us-qas-wg-socks5-203.relays.mullvad.net:1080
-socks5://us-qas-wg-socks5-204.relays.mullvad.net:1080
 socks5://us-qas-wg-socks5-301.relays.mullvad.net:1080
 socks5://us-qas-wg-socks5-302.relays.mullvad.net:1080
 socks5://us-qas-wg-socks5-303.relays.mullvad.net:1080
@@ -239,7 +216,6 @@ socks5://us-atl-wg-socks5-405.relays.mullvad.net:1080
 socks5://us-atl-wg-socks5-406.relays.mullvad.net:1080
 socks5://us-atl-wg-socks5-407.relays.mullvad.net:1080
 socks5://us-atl-wg-socks5-408.relays.mullvad.net:1080
-socks5://us-bos-wg-socks5-001.relays.mullvad.net:1080
 socks5://us-bos-wg-socks5-101.relays.mullvad.net:1080
 socks5://us-bos-wg-socks5-102.relays.mullvad.net:1080
 socks5://us-chi-wg-socks5-101.relays.mullvad.net:1080
@@ -270,9 +246,6 @@ socks5://us-dal-wg-socks5-003.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-401.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-402.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-403.relays.mullvad.net:1080
-socks5://us-dal-wg-socks5-601.relays.mullvad.net:1080
-socks5://us-dal-wg-socks5-603.relays.mullvad.net:1080
-socks5://us-dal-wg-socks5-604.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-701.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-702.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-703.relays.mullvad.net:1080
@@ -292,8 +265,6 @@ socks5://us-den-wg-socks5-205.relays.mullvad.net:1080
 socks5://us-den-wg-socks5-206.relays.mullvad.net:1080
 socks5://us-den-wg-socks5-207.relays.mullvad.net:1080
 socks5://us-den-wg-socks5-208.relays.mullvad.net:1080
-socks5://us-det-wg-socks5-001.relays.mullvad.net:1080
-socks5://us-det-wg-socks5-002.relays.mullvad.net:1080
 socks5://us-hou-wg-socks5-001.relays.mullvad.net:1080
 socks5://us-hou-wg-socks5-002.relays.mullvad.net:1080
 socks5://us-hou-wg-socks5-003.relays.mullvad.net:1080
@@ -335,10 +306,6 @@ socks5://us-lax-wg-socks5-605.relays.mullvad.net:1080
 socks5://us-lax-wg-socks5-606.relays.mullvad.net:1080
 socks5://us-lax-wg-socks5-607.relays.mullvad.net:1080
 socks5://us-lax-wg-socks5-608.relays.mullvad.net:1080
-socks5://us-lax-wg-socks5-701.relays.mullvad.net:1080
-socks5://us-lax-wg-socks5-702.relays.mullvad.net:1080
-socks5://us-lax-wg-socks5-703.relays.mullvad.net:1080
-socks5://us-lax-wg-socks5-704.relays.mullvad.net:1080
 socks5://us-txc-wg-socks5-001.relays.mullvad.net:1080
 socks5://us-txc-wg-socks5-002.relays.mullvad.net:1080
 socks5://us-mia-wg-socks5-001.relays.mullvad.net:1080
@@ -391,8 +358,6 @@ socks5://us-slc-wg-socks5-305.relays.mullvad.net:1080
 socks5://us-slc-wg-socks5-306.relays.mullvad.net:1080
 socks5://us-slc-wg-socks5-307.relays.mullvad.net:1080
 socks5://us-slc-wg-socks5-308.relays.mullvad.net:1080
-socks5://us-sfo-wg-socks5-001.relays.mullvad.net:1080
-socks5://us-sfo-wg-socks5-002.relays.mullvad.net:1080
 socks5://us-sjc-wg-socks5-401.relays.mullvad.net:1080
 socks5://us-sjc-wg-socks5-402.relays.mullvad.net:1080
 socks5://us-sjc-wg-socks5-501.relays.mullvad.net:1080
@@ -414,7 +379,5 @@ socks5://us-sea-wg-socks5-405.relays.mullvad.net:1080
 socks5://us-sea-wg-socks5-406.relays.mullvad.net:1080
 socks5://us-sea-wg-socks5-407.relays.mullvad.net:1080
 socks5://us-sea-wg-socks5-408.relays.mullvad.net:1080
-socks5://us-uyk-wg-socks5-201.relays.mullvad.net:1080
-socks5://us-uyk-wg-socks5-202.relays.mullvad.net:1080
 socks5://us-was-wg-socks5-001.relays.mullvad.net:1080
 socks5://us-was-wg-socks5-002.relays.mullvad.net:1080

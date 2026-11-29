@@ -23,10 +23,6 @@ au-syd-wg-101,au-syd-wg-socks5-101,au-syd-wg-socks5-101.relays.mullvad.net:1080,
 au-syd-wg-102,au-syd-wg-socks5-102,au-syd-wg-socks5-102.relays.mullvad.net:1080,Sydney,Australia,xtom,103.136.147.65,2a11:3:500::f101
 au-syd-wg-103,au-syd-wg-socks5-103,au-syd-wg-socks5-103.relays.mullvad.net:1080,Sydney,Australia,xtom,103.136.147.129,2a11:3:500::f201
 au-syd-wg-104,au-syd-wg-socks5-104,au-syd-wg-socks5-104.relays.mullvad.net:1080,Sydney,Australia,xtom,103.136.147.197,2a11:3:500::f301
-au-syd-wg-301,au-syd-wg-socks5-301,au-syd-wg-socks5-301.relays.mullvad.net:1080,Sydney,Australia,HostRoyale,103.120.6.2,2a06:3040:18:210::f001
-au-syd-wg-302,au-syd-wg-socks5-302,au-syd-wg-socks5-302.relays.mullvad.net:1080,Sydney,Australia,HostRoyale,103.120.6.127,2a06:3040:18:210::f101
-au-syd-wg-303,au-syd-wg-socks5-303,au-syd-wg-socks5-303.relays.mullvad.net:1080,Sydney,Australia,HostRoyale,103.141.60.2,2a06:3040:18:210::f201
-au-syd-wg-304,au-syd-wg-socks5-304,au-syd-wg-socks5-304.relays.mullvad.net:1080,Sydney,Australia,HostRoyale,103.141.60.127,2a06:3040:18:210::f301
 at-vie-wg-001,at-vie-wg-socks5-001,at-vie-wg-socks5-001.relays.mullvad.net:1080,Vienna,Austria,M247,146.70.116.130,2001:ac8:29:b3::f001
 at-vie-wg-002,at-vie-wg-socks5-002,at-vie-wg-socks5-002.relays.mullvad.net:1080,Vienna,Austria,M247,135.136.51.2,2001:ac8:29:b4::f001
 at-vie-wg-003,at-vie-wg-socks5-003,at-vie-wg-socks5-003.relays.mullvad.net:1080,Vienna,Austria,M247,135.136.51.130,2001:ac8:29:b5::f001
@@ -39,8 +35,6 @@ br-for-wg-001,br-for-wg-socks5-001,br-for-wg-socks5-001.relays.mullvad.net:1080,
 br-for-wg-002,br-for-wg-socks5-002,br-for-wg-socks5-002.relays.mullvad.net:1080,Fortaleza,Brazil,Zenlayer,98.98.12.182,2604:980:e007:100::f101
 br-sao-wg-201,br-sao-wg-socks5-201,br-sao-wg-socks5-201.relays.mullvad.net:1080,Sao Paulo,Brazil,DataPacket,169.150.198.66,2a02:6ea0:d00e:1::a01f
 br-sao-wg-202,br-sao-wg-socks5-202,br-sao-wg-socks5-202.relays.mullvad.net:1080,Sao Paulo,Brazil,DataPacket,169.150.198.79,2a02:6ea0:d00e:2::a02f
-br-sao-wg-301,br-sao-wg-socks5-301,br-sao-wg-socks5-301.relays.mullvad.net:1080,Sao Paulo,Brazil,HostRoyale,103.139.178.3,2a06:3040:10:610::f001
-br-sao-wg-302,br-sao-wg-socks5-302,br-sao-wg-socks5-302.relays.mullvad.net:1080,Sao Paulo,Brazil,HostRoyale,103.139.178.63,2a06:3040:10:610::f101
 bg-sof-wg-001,bg-sof-wg-socks5-001,bg-sof-wg-socks5-001.relays.mullvad.net:1080,Sofia,Bulgaria,M247,146.70.188.130,2001:ac8:30:55::f001
 bg-sof-wg-002,bg-sof-wg-socks5-002,bg-sof-wg-socks5-002.relays.mullvad.net:1080,Sofia,Bulgaria,M247,135.136.38.2,2001:ac8:30:56::f001
 bg-sof-wg-003,bg-sof-wg-socks5-003,bg-sof-wg-socks5-003.relays.mullvad.net:1080,Sofia,Bulgaria,M247,146.70.188.2,2001:ac8:30:54::f001
@@ -79,16 +73,12 @@ co-bog-wg-001,co-bog-wg-socks5-001,co-bog-wg-socks5-001.relays.mullvad.net:1080,
 co-bog-wg-002,co-bog-wg-socks5-002,co-bog-wg-socks5-002.relays.mullvad.net:1080,Bogota,Colombia,DataPacket,154.47.16.47,2a02:6ea0:f101:2::f001
 hr-zag-wg-001,hr-zag-wg-socks5-001,hr-zag-wg-socks5-001.relays.mullvad.net:1080,Zagreb,Croatia,DataPacket,154.47.29.2,2a02:6ea0:f401:1::a01f
 hr-zag-wg-002,hr-zag-wg-socks5-002,hr-zag-wg-socks5-002.relays.mullvad.net:1080,Zagreb,Croatia,DataPacket,154.47.29.15,2a02:6ea0:f401:2::a01f
-cy-nic-wg-001,cy-nic-wg-socks5-001,cy-nic-wg-socks5-001.relays.mullvad.net:1080,Nicosia,Cyprus,HostRoyale,195.47.194.131,2a06:3040:f:601::f001
-cy-nic-wg-002,cy-nic-wg-socks5-002,cy-nic-wg-socks5-002.relays.mullvad.net:1080,Nicosia,Cyprus,HostRoyale,195.47.194.161,2a06:3040:f:601::f101
 cz-prg-wg-101,cz-prg-wg-socks5-101,cz-prg-wg-socks5-101.relays.mullvad.net:1080,Prague,Czech Republic,M247,135.136.123.130,2001:ac8:33:e::f001
 cz-prg-wg-103,cz-prg-wg-socks5-103,cz-prg-wg-socks5-103.relays.mullvad.net:1080,Prague,Czech Republic,M247,135.136.123.2,2001:ac8:33:d::f001
 cz-prg-wg-201,cz-prg-wg-socks5-201,cz-prg-wg-socks5-201.relays.mullvad.net:1080,Prague,Czech Republic,DataPacket,178.249.209.162,2a02:6ea0:c201:1::f001
 cz-prg-wg-202,cz-prg-wg-socks5-202,cz-prg-wg-socks5-202.relays.mullvad.net:1080,Prague,Czech Republic,DataPacket,178.249.209.175,2a02:6ea0:c201:1::f101
 dk-cph-wg-401,dk-cph-wg-socks5-401,dk-cph-wg-socks5-401.relays.mullvad.net:1080,Copenhagen,Denmark,M247,146.70.197.2,2001:ac8:37:94::f001
 dk-cph-wg-402,dk-cph-wg-socks5-402,dk-cph-wg-socks5-402.relays.mullvad.net:1080,Copenhagen,Denmark,M247,146.70.197.130,2001:ac8:37:95::f001
-fr-bod-wg-001,fr-bod-wg-socks5-001,fr-bod-wg-socks5-001.relays.mullvad.net:1080,Bordeaux,France,HostRoyale,45.134.79.67,2a06:3040:4:610::f001
-fr-bod-wg-002,fr-bod-wg-socks5-002,fr-bod-wg-socks5-002.relays.mullvad.net:1080,Bordeaux,France,HostRoyale,45.134.79.97,2a06:3040:4:610::f101
 fr-mrs-wg-001,fr-mrs-wg-socks5-001,fr-mrs-wg-socks5-001.relays.mullvad.net:1080,Marseille,France,DataPacket,138.199.15.162,2a02:6ea0:dc05::a15f
 fr-mrs-wg-002,fr-mrs-wg-socks5-002,fr-mrs-wg-socks5-002.relays.mullvad.net:1080,Marseille,France,DataPacket,138.199.15.146,2a02:6ea0:dc06::a16f
 fr-par-wg-101,fr-par-wg-socks5-101,fr-par-wg-socks5-101.relays.mullvad.net:1080,Paris,France,M247,146.70.184.2,2001:ac8:25:3a::f001
@@ -145,7 +135,6 @@ mx-qro-wg-004,mx-qro-wg-socks5-004,mx-qro-wg-socks5-004.relays.mullvad.net:1080,
 nl-ams-wg-201,nl-ams-wg-socks5-201,nl-ams-wg-socks5-201.relays.mullvad.net:1080,Amsterdam,Netherlands,DataPacket,169.150.196.2,2a02:6ea0:c034:1::a30f
 nl-ams-wg-202,nl-ams-wg-socks5-202,nl-ams-wg-socks5-202.relays.mullvad.net:1080,Amsterdam,Netherlands,DataPacket,169.150.196.15,2a02:6ea0:c034:2::a31f
 nl-ams-wg-203,nl-ams-wg-socks5-203,nl-ams-wg-socks5-203.relays.mullvad.net:1080,Amsterdam,Netherlands,DataPacket,169.150.196.28,2a02:6ea0:c034:3::a32f
-nl-ams-wg-402,nl-ams-wg-socks5-402,nl-ams-wg-socks5-402.relays.mullvad.net:1080,Amsterdam,Netherlands,HostRoyale,62.101.160.3,2a06:3040:31:601::f101
 nz-akl-wg-301,nz-akl-wg-socks5-301,nz-akl-wg-socks5-301.relays.mullvad.net:1080,Auckland,New Zealand,hostuniversal,103.75.11.50,2404:f780:5:deb::f001
 nz-akl-wg-302,nz-akl-wg-socks5-302,nz-akl-wg-socks5-302.relays.mullvad.net:1080,Auckland,New Zealand,hostuniversal,103.75.11.66,2404:f780:5:dec::c02f
 nz-akl-wg-303,nz-akl-wg-socks5-303,nz-akl-wg-socks5-303.relays.mullvad.net:1080,Auckland,New Zealand,hostuniversal,103.75.11.98,2404:f780:5:def::f201
@@ -162,7 +151,6 @@ pl-waw-wg-201,pl-waw-wg-socks5-201,pl-waw-wg-socks5-201.relays.mullvad.net:1080,
 pl-waw-wg-202,pl-waw-wg-socks5-202,pl-waw-wg-socks5-202.relays.mullvad.net:1080,Warsaw,Poland,M247,146.70.144.34,2a0d:5600:13:c47::a02f
 pt-lis-wg-201,pt-lis-wg-socks5-201,pt-lis-wg-socks5-201.relays.mullvad.net:1080,Lisbon,Portugal,DataPacket,149.88.20.206,2a02:6ea0:fb01:1::f001
 pt-lis-wg-202,pt-lis-wg-socks5-202,pt-lis-wg-socks5-202.relays.mullvad.net:1080,Lisbon,Portugal,DataPacket,149.88.20.193,2a02:6ea0:fb01:2::f002
-pt-lis-wg-301,pt-lis-wg-socks5-301,pt-lis-wg-socks5-301.relays.mullvad.net:1080,Lisbon,Portugal,HostRoyale,185.92.210.195,2a06:3040:0:1410::f001
 ro-buh-wg-011,ro-buh-wg-socks5-011,ro-buh-wg-socks5-011.relays.mullvad.net:1080,Bucharest,Romania,M247,37.120.246.130,2a04:9dc0:0:136::f001
 ro-buh-wg-012,ro-buh-wg-socks5-012,ro-buh-wg-socks5-012.relays.mullvad.net:1080,Bucharest,Romania,M247,135.136.63.2,2a04:9dc0:0:135::f001
 ro-buh-wg-013,ro-buh-wg-socks5-013,ro-buh-wg-socks5-013.relays.mullvad.net:1080,Bucharest,Romania,M247,135.136.63.130,2a04:9dc0:0:134::f001
@@ -176,12 +164,8 @@ sg-sin-wg-102,sg-sin-wg-socks5-102,sg-sin-wg-socks5-102.relays.mullvad.net:1080,
 sg-sin-wg-103,sg-sin-wg-socks5-103,sg-sin-wg-socks5-103.relays.mullvad.net:1080,Singapore,Singapore,M247,135.136.98.130,2a0d:5600:d:43::f001
 sk-bts-wg-001,sk-bts-wg-socks5-001,sk-bts-wg-socks5-001.relays.mullvad.net:1080,Bratislava,Slovakia,DataPacket,138.199.34.129,2a02:6ea0:2901:1::f001
 sk-bts-wg-002,sk-bts-wg-socks5-002,sk-bts-wg-socks5-002.relays.mullvad.net:1080,Bratislava,Slovakia,DataPacket,138.199.34.143,2a02:6ea0:2901::a02f
-si-lju-wg-001,si-lju-wg-socks5-001,si-lju-wg-socks5-001.relays.mullvad.net:1080,Ljubljana,Slovenia,HostRoyale,93.115.0.3,2a06:3040:7:210::f001
-si-lju-wg-002,si-lju-wg-socks5-002,si-lju-wg-socks5-002.relays.mullvad.net:1080,Ljubljana,Slovenia,HostRoyale,93.115.0.33,2a06:3040:7:210::f101
 za-jnb-wg-001,za-jnb-wg-socks5-001,za-jnb-wg-socks5-001.relays.mullvad.net:1080,Johannesburg,South Africa,DataPacket,154.47.30.130,2a02:6ea0:f206::f001
 za-jnb-wg-002,za-jnb-wg-socks5-002,za-jnb-wg-socks5-002.relays.mullvad.net:1080,Johannesburg,South Africa,DataPacket,154.47.30.143,2a02:6ea0:f207::f001
-es-bcn-wg-001,es-bcn-wg-socks5-001,es-bcn-wg-socks5-001.relays.mullvad.net:1080,Barcelona,Spain,HostRoyale,185.188.61.195,2a06:3040:2:210::f001
-es-bcn-wg-002,es-bcn-wg-socks5-002,es-bcn-wg-socks5-002.relays.mullvad.net:1080,Barcelona,Spain,HostRoyale,185.188.61.225,2a06:3040:2:210::f101
 es-bcn-wg-101,es-bcn-wg-socks5-101,es-bcn-wg-socks5-101.relays.mullvad.net:1080,Barcelona,Spain,M247,146.70.22.130,2001:ac8:35:1::f001
 es-bcn-wg-102,es-bcn-wg-socks5-102,es-bcn-wg-socks5-102.relays.mullvad.net:1080,Barcelona,Spain,M247,135.136.126.2,2001:ac8:17:20::f001
 es-bcn-wg-103,es-bcn-wg-socks5-103,es-bcn-wg-socks5-103.relays.mullvad.net:1080,Barcelona,Spain,M247,135.136.126.130,2001:ac8:17:30::f001
@@ -190,8 +174,6 @@ es-mad-wg-102,es-mad-wg-socks5-102,es-mad-wg-socks5-102.relays.mullvad.net:1080,
 es-mad-wg-203,es-mad-wg-socks5-203,es-mad-wg-socks5-203.relays.mullvad.net:1080,Madrid,Spain,M247,146.70.74.98,2001:ac8:23:84::f001
 es-mad-wg-204,es-mad-wg-socks5-204,es-mad-wg-socks5-204.relays.mullvad.net:1080,Madrid,Spain,M247,135.136.16.130,2001:ac8:23:85::f001
 es-mad-wg-205,es-mad-wg-socks5-205,es-mad-wg-socks5-205.relays.mullvad.net:1080,Madrid,Spain,M247,135.136.4.130,2001:ac8:23:86::f001
-es-vlc-wg-001,es-vlc-wg-socks5-001,es-vlc-wg-socks5-001.relays.mullvad.net:1080,Valencia,Spain,HostRoyale,193.19.207.195,2a06:3040:3:210::f001
-es-vlc-wg-002,es-vlc-wg-socks5-002,es-vlc-wg-socks5-002.relays.mullvad.net:1080,Valencia,Spain,HostRoyale,193.19.207.225,2a06:3040:3:210::f101
 ch-zrh-wg-201,ch-zrh-wg-socks5-201,ch-zrh-wg-socks5-201.relays.mullvad.net:1080,Zurich,Switzerland,PrivateLayer,179.43.189.66,2a02:29b8:dc01:1832::f001
 ch-zrh-wg-202,ch-zrh-wg-socks5-202,ch-zrh-wg-socks5-202.relays.mullvad.net:1080,Zurich,Switzerland,PrivateLayer,46.19.136.226,2a02:29b8:dc01:1831::f101
 ch-zrh-wg-401,ch-zrh-wg-socks5-401,ch-zrh-wg-socks5-401.relays.mullvad.net:1080,Zurich,Switzerland,DataPacket,138.199.6.194,2a02:6ea0:d406:1::a18f
@@ -206,8 +188,6 @@ th-bkk-wg-001,th-bkk-wg-socks5-001,th-bkk-wg-socks5-001.relays.mullvad.net:1080,
 th-bkk-wg-002,th-bkk-wg-socks5-002,th-bkk-wg-socks5-002.relays.mullvad.net:1080,Bangkok,Thailand,Zenlayer,156.59.50.226,2602:ffe4:c09:109::f101
 tr-ist-wg-001,tr-ist-wg-socks5-001,tr-ist-wg-socks5-001.relays.mullvad.net:1080,Istanbul,Turkey,DataPacket,149.102.229.129,2a02:6ea0:e813::f001
 tr-ist-wg-002,tr-ist-wg-socks5-002,tr-ist-wg-socks5-002.relays.mullvad.net:1080,Istanbul,Turkey,DataPacket,149.102.229.158,2a02:6ea0:e813:1::f001
-gb-glw-wg-001,gb-glw-wg-socks5-001,gb-glw-wg-socks5-001.relays.mullvad.net:1080,Glasgow,UK,HostRoyale,185.201.188.3,2a06:3040:d:410::f001
-gb-glw-wg-002,gb-glw-wg-socks5-002,gb-glw-wg-socks5-002.relays.mullvad.net:1080,Glasgow,UK,HostRoyale,185.201.188.33,2a06:3040:d:410::f101
 gb-lon-wg-305,gb-lon-wg-socks5-305,gb-lon-wg-socks5-305.relays.mullvad.net:1080,London,UK,M247,146.70.119.2,2a04:9dc0:18:70::f001
 gb-lon-wg-306,gb-lon-wg-socks5-306,gb-lon-wg-socks5-306.relays.mullvad.net:1080,London,UK,M247,146.70.119.130,2a04:9dc0:18:71::f001
 gb-lon-wg-308,gb-lon-wg-socks5-308,gb-lon-wg-socks5-308.relays.mullvad.net:1080,London,UK,M247,135.136.58.130,2a04:9dc0:18:73::f001
@@ -219,9 +199,6 @@ ua-iev-wg-002,ua-iev-wg-socks5-002,ua-iev-wg-socks5-002.relays.mullvad.net:1080,
 us-qas-wg-101,us-qas-wg-socks5-101,us-qas-wg-socks5-101.relays.mullvad.net:1080,"Ashburn, VA",USA,DataPacket,185.156.46.130,2a02:6ea0:e206:1::a01f
 us-qas-wg-102,us-qas-wg-socks5-102,us-qas-wg-socks5-102.relays.mullvad.net:1080,"Ashburn, VA",USA,DataPacket,185.156.46.143,2a02:6ea0:e206:2::a02f
 us-qas-wg-103,us-qas-wg-socks5-103,us-qas-wg-socks5-103.relays.mullvad.net:1080,"Ashburn, VA",USA,DataPacket,185.156.46.156,2a02:6ea0:e206:3::a03f
-us-qas-wg-201,us-qas-wg-socks5-201,us-qas-wg-socks5-201.relays.mullvad.net:1080,"Ashburn, VA",USA,HostRoyale,103.81.230.3,2a01:4740:1::f001
-us-qas-wg-203,us-qas-wg-socks5-203,us-qas-wg-socks5-203.relays.mullvad.net:1080,"Ashburn, VA",USA,HostRoyale,103.81.231.3,2a01:4740:1::f201
-us-qas-wg-204,us-qas-wg-socks5-204,us-qas-wg-socks5-204.relays.mullvad.net:1080,"Ashburn, VA",USA,HostRoyale,103.81.231.127,2a01:4740:1::f301
 us-qas-wg-301,us-qas-wg-socks5-301,us-qas-wg-socks5-301.relays.mullvad.net:1080,"Ashburn, VA",USA,Tzulo,23.234.96.2,2607:9000:900:31::f001
 us-qas-wg-302,us-qas-wg-socks5-302,us-qas-wg-socks5-302.relays.mullvad.net:1080,"Ashburn, VA",USA,Tzulo,23.234.96.127,2607:9000:900:32::f001
 us-qas-wg-303,us-qas-wg-socks5-303,us-qas-wg-socks5-303.relays.mullvad.net:1080,"Ashburn, VA",USA,Tzulo,23.234.97.2,2607:9000:900:33::f001
@@ -240,7 +217,6 @@ us-atl-wg-405,us-atl-wg-socks5-405,us-atl-wg-socks5-405.relays.mullvad.net:1080,
 us-atl-wg-406,us-atl-wg-socks5-406,us-atl-wg-socks5-406.relays.mullvad.net:1080,"Atlanta, GA",USA,Tzulo,23.234.110.127,2607:9000:c00:36::f001
 us-atl-wg-407,us-atl-wg-socks5-407,us-atl-wg-socks5-407.relays.mullvad.net:1080,"Atlanta, GA",USA,Tzulo,23.234.111.3,2607:9000:c00:37::f001
 us-atl-wg-408,us-atl-wg-socks5-408,us-atl-wg-socks5-408.relays.mullvad.net:1080,"Atlanta, GA",USA,Tzulo,23.234.111.127,2607:9000:c00:38::f001
-us-bos-wg-001,us-bos-wg-socks5-001,us-bos-wg-socks5-001.relays.mullvad.net:1080,"Boston, MA",USA,HostRoyale,43.225.189.131,2a06:3040:12:610::a01f
 us-bos-wg-101,us-bos-wg-socks5-101,us-bos-wg-socks5-101.relays.mullvad.net:1080,"Boston, MA",USA,DataPacket,149.40.50.98,2a02:6ea0:f901::a01f
 us-bos-wg-102,us-bos-wg-socks5-102,us-bos-wg-socks5-102.relays.mullvad.net:1080,"Boston, MA",USA,DataPacket,149.40.50.112,2a02:6ea0:f901:1::a02f
 us-chi-wg-101,us-chi-wg-socks5-101,us-chi-wg-socks5-101.relays.mullvad.net:1080,"Chicago, IL",USA,M247,135.136.54.2,2a0d:5600:144:30::f001
@@ -271,9 +247,6 @@ us-dal-wg-003,us-dal-wg-socks5-003,us-dal-wg-socks5-003.relays.mullvad.net:1080,
 us-dal-wg-401,us-dal-wg-socks5-401,us-dal-wg-socks5-401.relays.mullvad.net:1080,"Dallas, TX",USA,DataPacket,37.19.200.156,2a02:6ea0:d20c:3::b72f
 us-dal-wg-402,us-dal-wg-socks5-402,us-dal-wg-socks5-402.relays.mullvad.net:1080,"Dallas, TX",USA,DataPacket,37.19.200.143,2a02:6ea0:d20c:2::b71f
 us-dal-wg-403,us-dal-wg-socks5-403,us-dal-wg-socks5-403.relays.mullvad.net:1080,"Dallas, TX",USA,DataPacket,37.19.200.130,2a02:6ea0:d20c:1::f001
-us-dal-wg-601,us-dal-wg-socks5-601,us-dal-wg-socks5-601.relays.mullvad.net:1080,"Dallas, TX",USA,HostRoyale,103.102.246.3,2a01:4740:2::f001
-us-dal-wg-603,us-dal-wg-socks5-603,us-dal-wg-socks5-603.relays.mullvad.net:1080,"Dallas, TX",USA,HostRoyale,103.102.247.3,2a01:4740:2::f201
-us-dal-wg-604,us-dal-wg-socks5-604,us-dal-wg-socks5-604.relays.mullvad.net:1080,"Dallas, TX",USA,HostRoyale,103.102.247.127,2a01:4740:2::f301
 us-dal-wg-701,us-dal-wg-socks5-701,us-dal-wg-socks5-701.relays.mullvad.net:1080,"Dallas, TX",USA,Tzulo,23.234.104.2,2607:9000:b00:31::f001
 us-dal-wg-702,us-dal-wg-socks5-702,us-dal-wg-socks5-702.relays.mullvad.net:1080,"Dallas, TX",USA,Tzulo,23.234.104.127,2607:9000:b00:32::f001
 us-dal-wg-703,us-dal-wg-socks5-703,us-dal-wg-socks5-703.relays.mullvad.net:1080,"Dallas, TX",USA,Tzulo,23.234.105.2,2607:9000:b00:33::f001
@@ -293,8 +266,6 @@ us-den-wg-205,us-den-wg-socks5-205,us-den-wg-socks5-205.relays.mullvad.net:1080,
 us-den-wg-206,us-den-wg-socks5-206,us-den-wg-socks5-206.relays.mullvad.net:1080,"Denver, CO",USA,Tzulo,23.234.70.127,2607:9000:2000:46::f001
 us-den-wg-207,us-den-wg-socks5-207,us-den-wg-socks5-207.relays.mullvad.net:1080,"Denver, CO",USA,Tzulo,23.234.71.2,2607:9000:2000:47::f001
 us-den-wg-208,us-den-wg-socks5-208,us-den-wg-socks5-208.relays.mullvad.net:1080,"Denver, CO",USA,Tzulo,23.234.71.127,2607:9000:2000:48::f001
-us-det-wg-001,us-det-wg-socks5-001,us-det-wg-socks5-001.relays.mullvad.net:1080,"Detroit, MI",USA,HostRoyale,185.141.119.131,2a06:3040:11:610::f001
-us-det-wg-002,us-det-wg-socks5-002,us-det-wg-socks5-002.relays.mullvad.net:1080,"Detroit, MI",USA,HostRoyale,185.141.119.161,2a06:3040:11:610::f101
 us-hou-wg-001,us-hou-wg-socks5-001,us-hou-wg-socks5-001.relays.mullvad.net:1080,"Houston, TX",USA,DataPacket,37.19.221.130,2a02:6ea0:e001::f001
 us-hou-wg-002,us-hou-wg-socks5-002,us-hou-wg-socks5-002.relays.mullvad.net:1080,"Houston, TX",USA,DataPacket,37.19.221.143,2a02:6ea0:e001:1::f001
 us-hou-wg-003,us-hou-wg-socks5-003,us-hou-wg-socks5-003.relays.mullvad.net:1080,"Houston, TX",USA,DataPacket,37.19.221.156,2a02:6ea0:e001:2::b55f
@@ -336,10 +307,6 @@ us-lax-wg-605,us-lax-wg-socks5-605,us-lax-wg-socks5-605.relays.mullvad.net:1080,
 us-lax-wg-606,us-lax-wg-socks5-606,us-lax-wg-socks5-606.relays.mullvad.net:1080,"Los Angeles, CA",USA,xtom,23.160.24.127,2602:fa45::f101
 us-lax-wg-607,us-lax-wg-socks5-607,us-lax-wg-socks5-607.relays.mullvad.net:1080,"Los Angeles, CA",USA,xtom,23.168.216.3,2602:f99d::f001
 us-lax-wg-608,us-lax-wg-socks5-608,us-lax-wg-socks5-608.relays.mullvad.net:1080,"Los Angeles, CA",USA,xtom,23.168.216.127,2602:f99d::f101
-us-lax-wg-701,us-lax-wg-socks5-701,us-lax-wg-socks5-701.relays.mullvad.net:1080,"Los Angeles, CA",USA,HostRoyale,103.251.26.3,2a01:4740:3::f001
-us-lax-wg-702,us-lax-wg-socks5-702,us-lax-wg-socks5-702.relays.mullvad.net:1080,"Los Angeles, CA",USA,HostRoyale,103.251.26.127,2a01:4740:3::f101
-us-lax-wg-703,us-lax-wg-socks5-703,us-lax-wg-socks5-703.relays.mullvad.net:1080,"Los Angeles, CA",USA,HostRoyale,103.251.27.3,2a01:4740:3::f201
-us-lax-wg-704,us-lax-wg-socks5-704,us-lax-wg-socks5-704.relays.mullvad.net:1080,"Los Angeles, CA",USA,HostRoyale,103.251.27.127,2a01:4740:3::f301
 us-txc-wg-001,us-txc-wg-socks5-001,us-txc-wg-socks5-001.relays.mullvad.net:1080,"McAllen, TX",USA,DataPacket,79.127.222.194,2a02:6ea0:fe00:1::f001
 us-txc-wg-002,us-txc-wg-socks5-002,us-txc-wg-socks5-002.relays.mullvad.net:1080,"McAllen, TX",USA,DataPacket,79.127.222.207,2a02:6ea0:fe00:2::f001
 us-mia-wg-001,us-mia-wg-socks5-001,us-mia-wg-socks5-001.relays.mullvad.net:1080,"Miami, FL",USA,DataPacket,45.134.142.219,2a02:6ea0:cc1f:2::b62f
@@ -392,8 +359,6 @@ us-slc-wg-305,us-slc-wg-socks5-305,us-slc-wg-socks5-305.relays.mullvad.net:1080,
 us-slc-wg-306,us-slc-wg-socks5-306,us-slc-wg-socks5-306.relays.mullvad.net:1080,"Salt Lake City, UT",USA,Tzulo,23.234.114.127,2607:9000:d00:7::f001
 us-slc-wg-307,us-slc-wg-socks5-307,us-slc-wg-socks5-307.relays.mullvad.net:1080,"Salt Lake City, UT",USA,Tzulo,23.234.115.3,2607:9000:d00:8::f001
 us-slc-wg-308,us-slc-wg-socks5-308,us-slc-wg-socks5-308.relays.mullvad.net:1080,"Salt Lake City, UT",USA,Tzulo,23.234.115.127,2607:9000:d00:9::f001
-us-sfo-wg-001,us-sfo-wg-socks5-001,us-sfo-wg-socks5-001.relays.mullvad.net:1080,"San Francisco, CA",USA,HostRoyale,45.153.102.3,2a06:3040:9:610::f101
-us-sfo-wg-002,us-sfo-wg-socks5-002,us-sfo-wg-socks5-002.relays.mullvad.net:1080,"San Francisco, CA",USA,HostRoyale,194.126.179.3,2a06:3040:9:610::f201
 us-sjc-wg-401,us-sjc-wg-socks5-401,us-sjc-wg-socks5-401.relays.mullvad.net:1080,"San Jose, CA",USA,DataPacket,79.127.217.34,2a02:6ea0:e611::f001
 us-sjc-wg-402,us-sjc-wg-socks5-402,us-sjc-wg-socks5-402.relays.mullvad.net:1080,"San Jose, CA",USA,DataPacket,79.127.217.47,2a02:6ea0:e611:1::f001
 us-sjc-wg-501,us-sjc-wg-socks5-501,us-sjc-wg-socks5-501.relays.mullvad.net:1080,"San Jose, CA",USA,Tzulo,23.234.92.3,2607:9000:800:31::f001
@@ -415,7 +380,5 @@ us-sea-wg-405,us-sea-wg-socks5-405,us-sea-wg-socks5-405.relays.mullvad.net:1080,
 us-sea-wg-406,us-sea-wg-socks5-406,us-sea-wg-socks5-406.relays.mullvad.net:1080,"Seattle, WA",USA,Tzulo,23.234.82.127,2607:9000:5000:36::f001
 us-sea-wg-407,us-sea-wg-socks5-407,us-sea-wg-socks5-407.relays.mullvad.net:1080,"Seattle, WA",USA,Tzulo,23.234.83.2,2607:9000:5000:37::f001
 us-sea-wg-408,us-sea-wg-socks5-408,us-sea-wg-socks5-408.relays.mullvad.net:1080,"Seattle, WA",USA,Tzulo,23.234.83.127,2607:9000:5000:38::f001
-us-uyk-wg-201,us-uyk-wg-socks5-201,us-uyk-wg-socks5-201.relays.mullvad.net:1080,"Secaucus, NJ",USA,HostRoyale,104.36.50.3,2a06:3040:22:620::f001
-us-uyk-wg-202,us-uyk-wg-socks5-202,us-uyk-wg-socks5-202.relays.mullvad.net:1080,"Secaucus, NJ",USA,HostRoyale,104.36.50.33,2a06:3040:22:620::f101
 us-was-wg-001,us-was-wg-socks5-001,us-was-wg-socks5-001.relays.mullvad.net:1080,Washington DC,USA,Zenlayer,185.213.193.3,2604:980:1002:11::f001
 us-was-wg-002,us-was-wg-socks5-002,us-was-wg-socks5-002.relays.mullvad.net:1080,Washington DC,USA,Zenlayer,185.213.193.127,2604:980:1002:11::f101
