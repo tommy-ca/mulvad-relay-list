@@ -193,6 +193,8 @@ gb-lon-wg-306,gb-lon-wg-socks5-306,gb-lon-wg-socks5-306.relays.mullvad.net:1080,
 gb-lon-wg-308,gb-lon-wg-socks5-308,gb-lon-wg-socks5-308.relays.mullvad.net:1080,London,UK,M247,135.136.58.130,2a04:9dc0:18:73::f001
 gb-mnc-wg-001,gb-mnc-wg-socks5-001,gb-mnc-wg-socks5-001.relays.mullvad.net:1080,Manchester,UK,M247,146.70.132.2,2001:ac8:8b:104::f001
 gb-mnc-wg-002,gb-mnc-wg-socks5-002,gb-mnc-wg-socks5-002.relays.mullvad.net:1080,Manchester,UK,M247,135.136.22.2,2001:ac8:8b:105::f001
+gb-mnc-wg-003,gb-mnc-wg-socks5-003,gb-mnc-wg-socks5-003.relays.mullvad.net:1080,Manchester,UK,M247,135.136.22.130,2001:ac8:8b:106::f001
+gb-mnc-wg-004,gb-mnc-wg-socks5-004,gb-mnc-wg-socks5-004.relays.mullvad.net:1080,Manchester,UK,M247,135.136.21.2,2001:ac8:8b:107::f001
 gb-mnc-wg-202,gb-mnc-wg-socks5-202,gb-mnc-wg-socks5-202.relays.mullvad.net:1080,Manchester,UK,Veloxserv,167.160.13.127,2a03:ee40:3304::f101
 ua-iev-wg-001,ua-iev-wg-socks5-001,ua-iev-wg-socks5-001.relays.mullvad.net:1080,Kyiv,Ukraine,DataPacket,149.102.240.79,2a02:6ea0:e109:2::a01f
 ua-iev-wg-002,ua-iev-wg-socks5-002,ua-iev-wg-socks5-002.relays.mullvad.net:1080,Kyiv,Ukraine,DataPacket,149.102.240.66,2a02:6ea0:e109:1::a02f
