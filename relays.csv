@@ -243,9 +243,6 @@ us-chi-wg-313,us-chi-wg-socks5-313,us-chi-wg-socks5-313.relays.mullvad.net:1080,
 us-chi-wg-314,us-chi-wg-socks5-314,us-chi-wg-socks5-314.relays.mullvad.net:1080,"Chicago, IL",USA,Tzulo,173.249.254.127,2607:9000:100:46::f001
 us-chi-wg-315,us-chi-wg-socks5-315,us-chi-wg-socks5-315.relays.mullvad.net:1080,"Chicago, IL",USA,Tzulo,173.249.255.2,2607:9000:100:47::f001
 us-chi-wg-316,us-chi-wg-socks5-316,us-chi-wg-socks5-316.relays.mullvad.net:1080,"Chicago, IL",USA,Tzulo,173.249.255.127,2607:9000:100:48::f001
-us-dal-wg-001,us-dal-wg-socks5-001,us-dal-wg-socks5-001.relays.mullvad.net:1080,"Dallas, TX",USA,M247,146.70.211.66,2001:ac8:9a:76::1f
-us-dal-wg-002,us-dal-wg-socks5-002,us-dal-wg-socks5-002.relays.mullvad.net:1080,"Dallas, TX",USA,M247,146.70.211.2,2001:ac8:9a:75::2f
-us-dal-wg-003,us-dal-wg-socks5-003,us-dal-wg-socks5-003.relays.mullvad.net:1080,"Dallas, TX",USA,M247,146.70.211.130,2001:ac8:9a:78::3f
 us-dal-wg-401,us-dal-wg-socks5-401,us-dal-wg-socks5-401.relays.mullvad.net:1080,"Dallas, TX",USA,DataPacket,37.19.200.156,2a02:6ea0:d20c:3::b72f
 us-dal-wg-402,us-dal-wg-socks5-402,us-dal-wg-socks5-402.relays.mullvad.net:1080,"Dallas, TX",USA,DataPacket,37.19.200.143,2a02:6ea0:d20c:2::b71f
 us-dal-wg-403,us-dal-wg-socks5-403,us-dal-wg-socks5-403.relays.mullvad.net:1080,"Dallas, TX",USA,DataPacket,37.19.200.130,2a02:6ea0:d20c:1::f001

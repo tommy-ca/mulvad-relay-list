@@ -242,9 +242,6 @@ socks5://us-chi-wg-socks5-313.relays.mullvad.net:1080
 socks5://us-chi-wg-socks5-314.relays.mullvad.net:1080
 socks5://us-chi-wg-socks5-315.relays.mullvad.net:1080
 socks5://us-chi-wg-socks5-316.relays.mullvad.net:1080
-socks5://us-dal-wg-socks5-001.relays.mullvad.net:1080
-socks5://us-dal-wg-socks5-002.relays.mullvad.net:1080
-socks5://us-dal-wg-socks5-003.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-401.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-402.relays.mullvad.net:1080
 socks5://us-dal-wg-socks5-403.relays.mullvad.net:1080
