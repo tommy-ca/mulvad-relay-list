@@ -81,7 +81,6 @@ socks5://dk-cph-wg-socks5-402.relays.mullvad.net:1080
 socks5://fr-bod-wg-socks5-001.relays.mullvad.net:1080
 socks5://fr-bod-wg-socks5-002.relays.mullvad.net:1080
 socks5://fr-mrs-wg-socks5-001.relays.mullvad.net:1080
-socks5://fr-mrs-wg-socks5-002.relays.mullvad.net:1080
 socks5://fr-par-wg-socks5-101.relays.mullvad.net:1080
 socks5://fr-par-wg-socks5-102.relays.mullvad.net:1080
 socks5://fr-par-wg-socks5-103.relays.mullvad.net:1080
@@ -175,6 +174,8 @@ socks5://es-mad-wg-socks5-102.relays.mullvad.net:1080
 socks5://es-mad-wg-socks5-203.relays.mullvad.net:1080
 socks5://es-mad-wg-socks5-204.relays.mullvad.net:1080
 socks5://es-mad-wg-socks5-205.relays.mullvad.net:1080
+socks5://es-vlc-wg-socks5-001.relays.mullvad.net:1080
+socks5://es-vlc-wg-socks5-002.relays.mullvad.net:1080
 socks5://ch-zrh-wg-socks5-201.relays.mullvad.net:1080
 socks5://ch-zrh-wg-socks5-202.relays.mullvad.net:1080
 socks5://ch-zrh-wg-socks5-401.relays.mullvad.net:1080

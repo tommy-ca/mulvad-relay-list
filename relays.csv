@@ -82,7 +82,6 @@ dk-cph-wg-402,dk-cph-wg-socks5-402,dk-cph-wg-socks5-402.relays.mullvad.net:1080,
 fr-bod-wg-001,fr-bod-wg-socks5-001,fr-bod-wg-socks5-001.relays.mullvad.net:1080,Bordeaux,France,Eisenia,134.49.82.3,2a07:bdc6::1:f001
 fr-bod-wg-002,fr-bod-wg-socks5-002,fr-bod-wg-socks5-002.relays.mullvad.net:1080,Bordeaux,France,Eisenia,134.49.82.126,2a07:bdc6::2:f001
 fr-mrs-wg-001,fr-mrs-wg-socks5-001,fr-mrs-wg-socks5-001.relays.mullvad.net:1080,Marseille,France,DataPacket,138.199.15.162,2a02:6ea0:dc05::a15f
-fr-mrs-wg-002,fr-mrs-wg-socks5-002,fr-mrs-wg-socks5-002.relays.mullvad.net:1080,Marseille,France,DataPacket,138.199.15.146,2a02:6ea0:dc06::a16f
 fr-par-wg-101,fr-par-wg-socks5-101,fr-par-wg-socks5-101.relays.mullvad.net:1080,Paris,France,M247,146.70.184.2,2001:ac8:25:3a::f001
 fr-par-wg-102,fr-par-wg-socks5-102,fr-par-wg-socks5-102.relays.mullvad.net:1080,Paris,France,M247,146.70.184.130,2001:ac8:25:3b::f001
 fr-par-wg-103,fr-par-wg-socks5-103,fr-par-wg-socks5-103.relays.mullvad.net:1080,Paris,France,M247,185.244.213.2,2001:ac8:25:3c::f001
@@ -176,6 +175,8 @@ es-mad-wg-102,es-mad-wg-socks5-102,es-mad-wg-socks5-102.relays.mullvad.net:1080,
 es-mad-wg-203,es-mad-wg-socks5-203,es-mad-wg-socks5-203.relays.mullvad.net:1080,Madrid,Spain,M247,146.70.74.98,2001:ac8:23:84::f001
 es-mad-wg-204,es-mad-wg-socks5-204,es-mad-wg-socks5-204.relays.mullvad.net:1080,Madrid,Spain,M247,135.136.16.130,2001:ac8:23:85::f001
 es-mad-wg-205,es-mad-wg-socks5-205,es-mad-wg-socks5-205.relays.mullvad.net:1080,Madrid,Spain,M247,135.136.4.130,2001:ac8:23:86::f001
+es-vlc-wg-001,es-vlc-wg-socks5-001,es-vlc-wg-socks5-001.relays.mullvad.net:1080,Valencia,Spain,Eisenia,134.49.84.3,2a07:bdc7::1:f001
+es-vlc-wg-002,es-vlc-wg-socks5-002,es-vlc-wg-socks5-002.relays.mullvad.net:1080,Valencia,Spain,Eisenia,134.49.84.126,2a07:bdc7::2:f001
 ch-zrh-wg-201,ch-zrh-wg-socks5-201,ch-zrh-wg-socks5-201.relays.mullvad.net:1080,Zurich,Switzerland,PrivateLayer,179.43.189.66,2a02:29b8:dc01:1832::f001
 ch-zrh-wg-202,ch-zrh-wg-socks5-202,ch-zrh-wg-socks5-202.relays.mullvad.net:1080,Zurich,Switzerland,PrivateLayer,46.19.136.226,2a02:29b8:dc01:1831::f101
 ch-zrh-wg-401,ch-zrh-wg-socks5-401,ch-zrh-wg-socks5-401.relays.mullvad.net:1080,Zurich,Switzerland,DataPacket,138.199.6.194,2a02:6ea0:d406:1::a18f
