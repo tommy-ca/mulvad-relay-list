@@ -165,6 +165,8 @@ sg-sin-wg-102,sg-sin-wg-socks5-102,sg-sin-wg-socks5-102.relays.mullvad.net:1080,
 sg-sin-wg-103,sg-sin-wg-socks5-103,sg-sin-wg-socks5-103.relays.mullvad.net:1080,Singapore,Singapore,M247,135.136.98.130,2a0d:5600:d:43::f001
 sk-bts-wg-001,sk-bts-wg-socks5-001,sk-bts-wg-socks5-001.relays.mullvad.net:1080,Bratislava,Slovakia,DataPacket,138.199.34.129,2a02:6ea0:2901:1::f001
 sk-bts-wg-002,sk-bts-wg-socks5-002,sk-bts-wg-socks5-002.relays.mullvad.net:1080,Bratislava,Slovakia,DataPacket,138.199.34.143,2a02:6ea0:2901::a02f
+si-lju-wg-001,si-lju-wg-socks5-001,si-lju-wg-socks5-001.relays.mullvad.net:1080,Ljubljana,Slovenia,Eisenia,134.49.89.3,2a12:601::1:f001
+si-lju-wg-002,si-lju-wg-socks5-002,si-lju-wg-socks5-002.relays.mullvad.net:1080,Ljubljana,Slovenia,Eisenia,134.49.89.126,2a12:601::2:f001
 za-jnb-wg-001,za-jnb-wg-socks5-001,za-jnb-wg-socks5-001.relays.mullvad.net:1080,Johannesburg,South Africa,DataPacket,154.47.30.130,2a02:6ea0:f206::f001
 za-jnb-wg-002,za-jnb-wg-socks5-002,za-jnb-wg-socks5-002.relays.mullvad.net:1080,Johannesburg,South Africa,DataPacket,154.47.30.143,2a02:6ea0:f207::f001
 es-bcn-wg-101,es-bcn-wg-socks5-101,es-bcn-wg-socks5-101.relays.mullvad.net:1080,Barcelona,Spain,M247,146.70.22.130,2001:ac8:35:1::f001
