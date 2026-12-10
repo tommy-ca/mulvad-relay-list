@@ -195,6 +195,7 @@ function FindProxyForURL(url, host) {
         "SOCKS5 th-bkk-wg-socks5-002.relays.mullvad.net:1080",
         "SOCKS5 tr-ist-wg-socks5-001.relays.mullvad.net:1080",
         "SOCKS5 tr-ist-wg-socks5-002.relays.mullvad.net:1080",
+        "SOCKS5 gb-glw-wg-socks5-002.relays.mullvad.net:1080",
         "SOCKS5 gb-lon-wg-socks5-305.relays.mullvad.net:1080",
         "SOCKS5 gb-lon-wg-socks5-306.relays.mullvad.net:1080",
         "SOCKS5 gb-lon-wg-socks5-308.relays.mullvad.net:1080",

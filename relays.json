@@ -3298,6 +3298,23 @@
     "display_label": "Istanbul, Turkey (DataPacket)"
   },
   {
+    "hostname": "gb-glw-wg-002",
+    "socks5_hostname": "gb-glw-wg-socks5-002",
+    "socks5_endpoint": "gb-glw-wg-socks5-002.relays.mullvad.net:1080",
+    "location_id": "gb-glw",
+    "city": "Glasgow",
+    "country": "UK",
+    "provider": "Eisenia",
+    "ipv4": "134.49.92.126",
+    "ipv6": "2a12:602::2:f001",
+    "weight": 100,
+    "owned": false,
+    "active": true,
+    "include_in_country": true,
+    "source": "mullvad",
+    "display_label": "Glasgow, UK (Eisenia)"
+  },
+  {
     "hostname": "gb-lon-wg-305",
     "socks5_hostname": "gb-lon-wg-socks5-305",
     "socks5_endpoint": "gb-lon-wg-socks5-305.relays.mullvad.net:1080",
