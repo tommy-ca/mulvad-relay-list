@@ -123,7 +123,7 @@ it-mil-wg-202,it-mil-wg-socks5-202,it-mil-wg-socks5-202.relays.mullvad.net:1080,
 it-mil-wg-203,it-mil-wg-socks5-203,it-mil-wg-socks5-203.relays.mullvad.net:1080,Milan,Italy,M247,135.136.125.2,2001:ac8:24:1a::f001
 it-pmo-wg-001,it-pmo-wg-socks5-001,it-pmo-wg-socks5-001.relays.mullvad.net:1080,Palermo,Italy,DataPacket,149.22.91.66,2a02:6ea0:4f00::f001
 it-pmo-wg-002,it-pmo-wg-socks5-002,it-pmo-wg-socks5-002.relays.mullvad.net:1080,Palermo,Italy,DataPacket,149.22.91.79,2a02:6ea0:4f00::f101
-jp-tyo-wg-001,jp-tyo-wg-socks5-001,jp-tyo-wg-socks5-001.relays.mullvad.net:1080,Tokyo,Japan,DataPacket,138.199.21.239,2a02:6ea0:d31c::a15f
+jp-tyo-wg-002,jp-tyo-wg-socks5-002,jp-tyo-wg-socks5-002.relays.mullvad.net:1080,Tokyo,Japan,DataPacket,138.199.21.226,2a02:6ea0:d31b::a14f
 jp-tyo-wg-201,jp-tyo-wg-socks5-201,jp-tyo-wg-socks5-201.relays.mullvad.net:1080,Tokyo,Japan,M247,146.70.201.2,2001:ac8:40:13::f001
 jp-tyo-wg-202,jp-tyo-wg-socks5-202,jp-tyo-wg-socks5-202.relays.mullvad.net:1080,Tokyo,Japan,M247,146.70.201.130,2001:ac8:40:14::f001
 jp-tyo-wg-203,jp-tyo-wg-socks5-203,jp-tyo-wg-socks5-203.relays.mullvad.net:1080,Tokyo,Japan,M247,135.136.55.2,2001:ac8:40:1d::f001
