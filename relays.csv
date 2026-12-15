@@ -23,6 +23,10 @@ au-syd-wg-101,au-syd-wg-socks5-101,au-syd-wg-socks5-101.relays.mullvad.net:1080,
 au-syd-wg-102,au-syd-wg-socks5-102,au-syd-wg-socks5-102.relays.mullvad.net:1080,Sydney,Australia,xtom,103.136.147.65,2a11:3:500::f101
 au-syd-wg-103,au-syd-wg-socks5-103,au-syd-wg-socks5-103.relays.mullvad.net:1080,Sydney,Australia,xtom,103.136.147.129,2a11:3:500::f201
 au-syd-wg-104,au-syd-wg-socks5-104,au-syd-wg-socks5-104.relays.mullvad.net:1080,Sydney,Australia,xtom,103.136.147.197,2a11:3:500::f301
+au-syd-wg-301,au-syd-wg-socks5-301,au-syd-wg-socks5-301.relays.mullvad.net:1080,Sydney,Australia,Eisenia,136.176.238.3,2a09:9b85::1:f001
+au-syd-wg-302,au-syd-wg-socks5-302,au-syd-wg-socks5-302.relays.mullvad.net:1080,Sydney,Australia,Eisenia,136.176.238.61,2a09:9b85::2:f001
+au-syd-wg-303,au-syd-wg-socks5-303,au-syd-wg-socks5-303.relays.mullvad.net:1080,Sydney,Australia,Eisenia,136.176.238.119,2a09:9b85::3:f001
+au-syd-wg-304,au-syd-wg-socks5-304,au-syd-wg-socks5-304.relays.mullvad.net:1080,Sydney,Australia,Eisenia,136.176.238.177,2a09:9b85::4:f001
 at-vie-wg-001,at-vie-wg-socks5-001,at-vie-wg-socks5-001.relays.mullvad.net:1080,Vienna,Austria,M247,146.70.116.130,2001:ac8:29:b3::f001
 at-vie-wg-002,at-vie-wg-socks5-002,at-vie-wg-socks5-002.relays.mullvad.net:1080,Vienna,Austria,M247,135.136.51.2,2001:ac8:29:b4::f001
 at-vie-wg-003,at-vie-wg-socks5-003,at-vie-wg-socks5-003.relays.mullvad.net:1080,Vienna,Austria,M247,135.136.51.130,2001:ac8:29:b5::f001
@@ -136,6 +140,8 @@ mx-qro-wg-004,mx-qro-wg-socks5-004,mx-qro-wg-socks5-004.relays.mullvad.net:1080,
 nl-ams-wg-201,nl-ams-wg-socks5-201,nl-ams-wg-socks5-201.relays.mullvad.net:1080,Amsterdam,Netherlands,DataPacket,169.150.196.2,2a02:6ea0:c034:1::a30f
 nl-ams-wg-202,nl-ams-wg-socks5-202,nl-ams-wg-socks5-202.relays.mullvad.net:1080,Amsterdam,Netherlands,DataPacket,169.150.196.15,2a02:6ea0:c034:2::a31f
 nl-ams-wg-203,nl-ams-wg-socks5-203,nl-ams-wg-socks5-203.relays.mullvad.net:1080,Amsterdam,Netherlands,DataPacket,169.150.196.28,2a02:6ea0:c034:3::a32f
+nl-ams-wg-401,nl-ams-wg-socks5-401,nl-ams-wg-socks5-401.relays.mullvad.net:1080,Amsterdam,Netherlands,Eisenia,136.176.239.3,2a09:9b86::1:f001
+nl-ams-wg-402,nl-ams-wg-socks5-402,nl-ams-wg-socks5-402.relays.mullvad.net:1080,Amsterdam,Netherlands,Eisenia,136.176.239.126,2a09:9b86::2:f001
 nz-akl-wg-301,nz-akl-wg-socks5-301,nz-akl-wg-socks5-301.relays.mullvad.net:1080,Auckland,New Zealand,hostuniversal,103.75.11.50,2404:f780:5:deb::f001
 nz-akl-wg-302,nz-akl-wg-socks5-302,nz-akl-wg-socks5-302.relays.mullvad.net:1080,Auckland,New Zealand,hostuniversal,103.75.11.66,2404:f780:5:dec::c02f
 nz-akl-wg-303,nz-akl-wg-socks5-303,nz-akl-wg-socks5-303.relays.mullvad.net:1080,Auckland,New Zealand,hostuniversal,103.75.11.98,2404:f780:5:def::f201
@@ -172,6 +178,7 @@ si-lju-wg-002,si-lju-wg-socks5-002,si-lju-wg-socks5-002.relays.mullvad.net:1080,
 za-jnb-wg-001,za-jnb-wg-socks5-001,za-jnb-wg-socks5-001.relays.mullvad.net:1080,Johannesburg,South Africa,DataPacket,154.47.30.130,2a02:6ea0:f206::f001
 za-jnb-wg-002,za-jnb-wg-socks5-002,za-jnb-wg-socks5-002.relays.mullvad.net:1080,Johannesburg,South Africa,DataPacket,154.47.30.143,2a02:6ea0:f207::f001
 es-bcn-wg-001,es-bcn-wg-socks5-001,es-bcn-wg-socks5-001.relays.mullvad.net:1080,Barcelona,Spain,Eisenia,136.176.237.3,2a09:9b84::1:f001
+es-bcn-wg-002,es-bcn-wg-socks5-002,es-bcn-wg-socks5-002.relays.mullvad.net:1080,Barcelona,Spain,Eisenia,136.176.237.126,2a09:9b84::2:f001
 es-bcn-wg-101,es-bcn-wg-socks5-101,es-bcn-wg-socks5-101.relays.mullvad.net:1080,Barcelona,Spain,M247,146.70.22.130,2001:ac8:35:1::f001
 es-bcn-wg-102,es-bcn-wg-socks5-102,es-bcn-wg-socks5-102.relays.mullvad.net:1080,Barcelona,Spain,M247,135.136.126.2,2001:ac8:17:20::f001
 es-bcn-wg-103,es-bcn-wg-socks5-103,es-bcn-wg-socks5-103.relays.mullvad.net:1080,Barcelona,Spain,M247,135.136.126.130,2001:ac8:17:30::f001
@@ -277,6 +284,8 @@ us-den-wg-205,us-den-wg-socks5-205,us-den-wg-socks5-205.relays.mullvad.net:1080,
 us-den-wg-206,us-den-wg-socks5-206,us-den-wg-socks5-206.relays.mullvad.net:1080,"Denver, CO",USA,Tzulo,23.234.70.127,2607:9000:2000:46::f001
 us-den-wg-207,us-den-wg-socks5-207,us-den-wg-socks5-207.relays.mullvad.net:1080,"Denver, CO",USA,Tzulo,23.234.71.2,2607:9000:2000:47::f001
 us-den-wg-208,us-den-wg-socks5-208,us-den-wg-socks5-208.relays.mullvad.net:1080,"Denver, CO",USA,Tzulo,23.234.71.127,2607:9000:2000:48::f001
+us-det-wg-001,us-det-wg-socks5-001,us-det-wg-socks5-001.relays.mullvad.net:1080,"Detroit, MI",USA,Eisenia,147.90.111.3,2a12:605::1:f001
+us-det-wg-002,us-det-wg-socks5-002,us-det-wg-socks5-002.relays.mullvad.net:1080,"Detroit, MI",USA,Eisenia,147.90.111.126,2a12:605::2:f001
 us-hou-wg-001,us-hou-wg-socks5-001,us-hou-wg-socks5-001.relays.mullvad.net:1080,"Houston, TX",USA,DataPacket,37.19.221.130,2a02:6ea0:e001::f001
 us-hou-wg-002,us-hou-wg-socks5-002,us-hou-wg-socks5-002.relays.mullvad.net:1080,"Houston, TX",USA,DataPacket,37.19.221.143,2a02:6ea0:e001:1::f001
 us-hou-wg-003,us-hou-wg-socks5-003,us-hou-wg-socks5-003.relays.mullvad.net:1080,"Houston, TX",USA,DataPacket,37.19.221.156,2a02:6ea0:e001:2::b55f
@@ -370,6 +379,8 @@ us-slc-wg-305,us-slc-wg-socks5-305,us-slc-wg-socks5-305.relays.mullvad.net:1080,
 us-slc-wg-306,us-slc-wg-socks5-306,us-slc-wg-socks5-306.relays.mullvad.net:1080,"Salt Lake City, UT",USA,Tzulo,23.234.114.127,2607:9000:d00:7::f001
 us-slc-wg-307,us-slc-wg-socks5-307,us-slc-wg-socks5-307.relays.mullvad.net:1080,"Salt Lake City, UT",USA,Tzulo,23.234.115.3,2607:9000:d00:8::f001
 us-slc-wg-308,us-slc-wg-socks5-308,us-slc-wg-socks5-308.relays.mullvad.net:1080,"Salt Lake City, UT",USA,Tzulo,23.234.115.127,2607:9000:d00:9::f001
+us-sfo-wg-001,us-sfo-wg-socks5-001,us-sfo-wg-socks5-001.relays.mullvad.net:1080,"San Francisco, CA",USA,Eisenia,158.173.195.3,2a09:9b81::1:f001
+us-sfo-wg-002,us-sfo-wg-socks5-002,us-sfo-wg-socks5-002.relays.mullvad.net:1080,"San Francisco, CA",USA,Eisenia,158.173.195.126,2a09:9b81::2:f001
 us-sjc-wg-401,us-sjc-wg-socks5-401,us-sjc-wg-socks5-401.relays.mullvad.net:1080,"San Jose, CA",USA,DataPacket,79.127.217.34,2a02:6ea0:e611::f001
 us-sjc-wg-402,us-sjc-wg-socks5-402,us-sjc-wg-socks5-402.relays.mullvad.net:1080,"San Jose, CA",USA,DataPacket,79.127.217.47,2a02:6ea0:e611:1::f001
 us-sjc-wg-501,us-sjc-wg-socks5-501,us-sjc-wg-socks5-501.relays.mullvad.net:1080,"San Jose, CA",USA,Tzulo,23.234.92.3,2607:9000:800:31::f001
