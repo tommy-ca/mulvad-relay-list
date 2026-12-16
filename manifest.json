@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T16:33:50.613086+00:00",
-  "relay_count": 405,
+  "generated_at": "2026-12-16T07:59:25.713943+00:00",
+  "relay_count": 407,
   "filters": {},
   "verification": {
     "enabled": true,
@@ -9,29 +9,29 @@
   "artifacts": {
     "json": {
       "path": "build/mullvad_relays.json",
-      "sha256": "a4cee48c3e0ce6a7357bd4d22a3d84dd87ec08c3442fe5ed6437b67ea793283e",
-      "size_bytes": 201764
+      "sha256": "ae5c2d5a87e378262810afec903b141cdbd006c33faedbaf75e30a28a5169962",
+      "size_bytes": 202751
     },
     "text": {
       "path": "build/mullvad_relays.txt",
-      "sha256": "d6c5a57bd4a3709d89fa73340ab74ac778a1bd90e5af794322a97525464f8b45",
-      "size_bytes": 21870
+      "sha256": "b9234d78d59a569720ead43ce2fd0911561ec7fca8e72b1650d59a523375b57d",
+      "size_bytes": 21978
     },
     "pac": {
       "path": "build/mullvad_relays.pac",
-      "sha256": "e572ab2195195c8f36aeb5393895c6a95972589e67e149c793789da14bac5e8e",
-      "size_bytes": 25776
+      "sha256": "89476a21390f9103fb49abfc4b62fe21300636263d0fed346677b33cb7271d15",
+      "size_bytes": 25902
     },
     "csv": {
       "path": "build/mullvad_relays.csv",
-      "sha256": "5499a0e1bfed06d2143b1ddf3d73486ec25f57cbf85638dfb651f1365075eff6",
-      "size_bytes": 57806
+      "sha256": "b378486152d0532c6e9fa412eff9e6d366f5b2104dbf99daf3cfa46704df2183",
+      "size_bytes": 58079
     }
   },
   "metadata": {
     "trigger": "schedule",
-    "run_id": "49589519116",
-    "run_number": "7687",
+    "run_id": "49747900018",
+    "run_number": "7688",
     "inputs": {}
   }
 }
