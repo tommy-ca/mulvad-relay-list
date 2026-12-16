@@ -43,6 +43,7 @@ function FindProxyForURL(url, host) {
         "SOCKS5 br-sao-wg-socks5-202.relays.mullvad.net:1080",
         "SOCKS5 br-sao-wg-socks5-301.relays.mullvad.net:1080",
         "SOCKS5 br-sao-wg-socks5-302.relays.mullvad.net:1080",
+        "SOCKS5 br-sao-wg-socks5-304.relays.mullvad.net:1080",
         "SOCKS5 bg-sof-wg-socks5-001.relays.mullvad.net:1080",
         "SOCKS5 bg-sof-wg-socks5-002.relays.mullvad.net:1080",
         "SOCKS5 bg-sof-wg-socks5-003.relays.mullvad.net:1080",
@@ -240,6 +241,8 @@ function FindProxyForURL(url, host) {
         "SOCKS5 us-atl-wg-socks5-406.relays.mullvad.net:1080",
         "SOCKS5 us-atl-wg-socks5-407.relays.mullvad.net:1080",
         "SOCKS5 us-atl-wg-socks5-408.relays.mullvad.net:1080",
+        "SOCKS5 us-bos-wg-socks5-001.relays.mullvad.net:1080",
+        "SOCKS5 us-bos-wg-socks5-002.relays.mullvad.net:1080",
         "SOCKS5 us-bos-wg-socks5-101.relays.mullvad.net:1080",
         "SOCKS5 us-bos-wg-socks5-102.relays.mullvad.net:1080",
         "SOCKS5 us-chi-wg-socks5-101.relays.mullvad.net:1080",
@@ -406,6 +409,8 @@ function FindProxyForURL(url, host) {
         "SOCKS5 us-sea-wg-socks5-406.relays.mullvad.net:1080",
         "SOCKS5 us-sea-wg-socks5-407.relays.mullvad.net:1080",
         "SOCKS5 us-sea-wg-socks5-408.relays.mullvad.net:1080",
+        "SOCKS5 us-uyk-wg-socks5-201.relays.mullvad.net:1080",
+        "SOCKS5 us-uyk-wg-socks5-202.relays.mullvad.net:1080",
         "SOCKS5 us-was-wg-socks5-001.relays.mullvad.net:1080",
         "SOCKS5 us-was-wg-socks5-002.relays.mullvad.net:1080"
     ];
